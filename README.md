@@ -1,30 +1,37 @@
 
 # Hi, I'm Yo Nishida 👋
 
-## About Me
+## 👤 About Me
 
-- Undergraduate student at Nagoya Institute of Technology
-- Computational Physics & Machine Learning
-- Interested in AI for Science and AI Engineering
+- 🎓 Fourth-year undergraduate student at Nagoya Institute of Technology, specializing in computational statistical physics in the [Isobe Laboratory](https://github.com/isobe-lab).
+- 💻 AI Engineering Intern at Matsuo Institute, Inc.
+- 🔬 My research focuses on structural relaxation in glasses.
 
-## Research Interests
+## 🔬 Research
 
-- Glassy Dynamics
-- Graph Neural Networks
-- Molecular Simulation
+- Predicting particle hopping probabilities in binary hard-disk glass-forming systems using Graph Neural Networks (GNN).
 
-## Conference Presentations
+### Conference Presentations 
 
-- 2026.12 — YITP International Conference (Poster)
+#### 2026
 
-## Competitions
+- December 14–18, 2026 — [YITP International Conference](https://indico.yukawa.kyoto-u.ac.jp/event/90/), Poster Presentation
+- November 24, 2026 — [NOREMIA Symposium at NITech](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/), Poster Presentation
 
-- SIGNATE Student Cup 2026 — 82nd / 330
+## 💻 AI & Engineering Experience
 
-## Technical Skills
+#### 2026
 
-- Python
-- PyTorch
-- TypeScript
-- Next.js
-- FastAPI
+- **June – July | [Automated Exhibition Report Generation System](https://github.com/Hello-AI-japan/pj_tenjikai_automation)**
+  - Developed an AI-powered application using OCR and LLMs.
+  - Reduced processing time from 10 minutes to 30 seconds per task (95% reduction).
+
+- **August 3 – September 3 | [SIGNATE Student Cup 2026](https://user.competition.signate.jp/ja/competition/detail/?competition=54ee8a27750e4c8cb053d3aec3e2cebf)**
+  - Data science competition focused on predicting customer purchase propensity.
+  - 🥉 Bronze Medal — Ranked 82nd out of 488 teams.
+  - Served as the leader of a three-member team.
+
+- **[Matsuo Lab AI Courses, The University of Tokyo](https://weblab.t.u-tokyo.ac.jp/news/open_courses/) (Ongoing)**
+  - Deep Learning
+  - AI Engineering
+  - Global Consumer Intelligence (GCI)
