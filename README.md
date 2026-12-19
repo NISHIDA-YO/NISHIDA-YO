@@ -14,8 +14,8 @@
 
 #### 2026
 
-- December 14–18, 2026 — [YITP International Conference](https://indico.yukawa.kyoto-u.ac.jp/event/90/), Poster Presentation
-- November 24, 2026 — [NOREMIA Symposium at Nagoya Institute of Technology](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/), Poster Presentation
+- December 14–18 — [YITP International Conference](https://indico.yukawa.kyoto-u.ac.jp/event/90/), Poster Presentation
+- November 24 — [NOREMIA Symposium at Nagoya Institute of Technology](https://csp.web.nitech.ac.jp/pages/events/2026-NOREMIA-symposium/), Poster Presentation
 
 ## 💻 Others ( AI & Engineering Experience )
 
